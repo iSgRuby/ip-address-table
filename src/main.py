@@ -100,7 +100,7 @@ class AnalizadorIp:
         self.direccion_red = ipaddress.IPv4Address(bytes(red_octetos))
 
     def initPrimerHost(self):
-        primer_host_octetos = list(self.direccion_red.packed)
+        primer_host_octetos = list(self.ip.packed)
         primer_host_octetos[-1] += 1
 
         self.primer_host = ipaddress.IPv4Address(bytes(primer_host_octetos))
